@@ -4,7 +4,9 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Dude, it's Python. Not something else.</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/shareon@2/dist/shareon.min.css">
         <link rel="stylesheet" href="styles.css">
+        <script src="https://cdn.jsdelivr.net/npm/shareon@2/dist/shareon.iife.js" defer init></script>
         <script src="script.js" defer></script>
     </head>
     <body>
@@ -12,11 +14,15 @@
       <h1>It's <s id="python">Python</s>, not <s id="word">phyton</s></h1>
 
         <div class="share">
-            <a class="twitter-share-button"
-               href="https://x.com/intent/tweet"
-               data-text="Dude, it's Python. Not something else."
-               data-url="https://itspython.com/" data-size="large"
-               data-hashtags="itspython">Share on X</a>
+            <div class="shareon"
+                 data-url="https://itspython.com/"
+                 data-title="Dude, it's Python. Not something else.">
+                <a class="twitter" data-hashtags="itspython"></a>
+                <a class="threads"></a>
+                <a class="linkedin"></a>
+                <a class="email"></a>
+                <a class="copy-url">Copy URL</a>
+            </div>
         </div>
 
     </body>
