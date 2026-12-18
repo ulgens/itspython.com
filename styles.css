@@ -1,0 +1,28 @@
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    color: #434343;
+    background-color: #fdfdfd;
+    margin: 200px 0;
+}
+h1 {
+    text-align: center;
+    letter-spacing: -3px;
+    font-size: 60px;
+}
+h1 s {
+    text-decoration: none;
+    color: #234c7a;
+    text-shadow: none;
+}
+.share {
+    padding-top: 30px;
+    text-align: center;
+}
+.widget {
+     padding-top: 75px;
+     text-align: center;
+}
+#python {
+    color: #fec115;
+    text-shadow: 1px 1px #838383;
+}
