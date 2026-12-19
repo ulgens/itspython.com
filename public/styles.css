@@ -1,0 +1,137 @@
+body {
+    min-height: 100svh;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #18181b;
+    background-color: #fff;
+}
+/* The corner link is a zero-height grid item; keep main and footer on the two real rows. */
+main {
+    grid-row: 1;
+    display: grid;
+    place-content: center;
+    padding: 24px;
+    text-align: center;
+}
+h1 {
+    margin: 0;
+    font-size: clamp(2.25rem, 7vw, 4rem);
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+}
+h1 span {
+    text-decoration: none;
+    color: #234c7a;
+    text-shadow: none;
+}
+h1 span.keep {
+    color: inherit;
+    white-space: nowrap;
+}
+#python {
+    color: #fec115;
+}
+.callout {
+    margin: 24px 0 0;
+    color: #71717a;
+}
+.callout a {
+    color: #234c7a;
+    font-weight: 600;
+    text-underline-offset: 3px;
+}
+footer {
+    grid-row: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 16px;
+    padding: 16px 24px;
+    border-top: 1px solid #e5e5e5;
+}
+.share-label {
+    color: #71717a;
+    font-size: 13px;
+    font-weight: 500;
+}
+.shareon {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.shareon > [class] {
+    box-sizing: border-box;
+    height: 36px;
+    min-width: 36px;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid #e4e4e7;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #3f3f46;
+    line-height: 18px;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+.shareon > [class]:hover {
+    background-color: #f4f4f5;
+    border-color: #d4d4d8;
+    opacity: 1;
+}
+.shareon > *::before {
+    filter: brightness(0) invert(0.25);
+}
+.shareon > [class]:hover::before {
+    filter: brightness(0);
+}
+.shareon > *:empty {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.shareon > *:empty::before {
+    position: static;
+    width: 18px;
+    height: 18px;
+    background-size: 18px 18px;
+}
+.shareon > *:not(:empty) {
+    font-size: 13px;
+}
+.shareon > *:not(:empty)::before {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    background-size: 18px 18px;
+}
+a:focus-visible {
+    outline: 2px solid #234c7a;
+    outline-offset: 3px;
+}
+.github-corner:hover .octo-arm {
+    animation: octocat-wave 560ms ease-in-out;
+}
+@keyframes octocat-wave {
+    0%, 100% { transform: rotate(0); }
+    20%, 60% { transform: rotate(-25deg); }
+    40%, 80% { transform: rotate(10deg); }
+}
+@media (max-width: 500px) {
+    .github-corner:hover .octo-arm {
+        animation: none;
+    }
+    .github-corner .octo-arm {
+        animation: octocat-wave 560ms ease-in-out;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .github-corner:hover .octo-arm,
+    .github-corner .octo-arm {
+        animation: none;
+    }
+    .shareon > * {
+        transition: none;
+    }
+}
