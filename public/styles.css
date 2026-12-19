@@ -1,49 +1,59 @@
 body {
-    font-family: Helvetica, Arial, sans-serif;
-    color: #434343;
-    background-color: #fdfdfd;
-    margin: 200px 0;
+    min-height: 100svh;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #18181b;
+    background-color: #fff;
+}
+/* The corner link is a zero-height grid item; keep main and footer on the two real rows. */
+main {
+    grid-row: 1;
+    display: grid;
+    place-content: center;
+    padding: 24px;
+    text-align: center;
 }
 h1 {
-    text-align: center;
-    letter-spacing: -3px;
-    font-size: 60px;
+    margin: 0;
+    font-size: clamp(2.25rem, 7vw, 4rem);
+    letter-spacing: -0.03em;
+    line-height: 1.1;
 }
 h1 span {
     text-decoration: none;
     color: #234c7a;
     text-shadow: none;
 }
-footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 12px 16px;
-    border-top: 1px solid #e5e5e5;
-}
-.share-label {
-    color: #767676;
-    font-size: 14px;
-}
 #python {
     color: #fec115;
-    text-shadow: 1px 1px #838383;
 }
 .callout {
-    margin-top: 60px;
-    padding: 24px 16px;
-    border-top: 1px solid #e5e5e5;
-    background-color: #f5f5f5;
-    text-align: center;
+    margin: 24px 0 0;
+    color: #71717a;
 }
 .callout a {
     color: #234c7a;
     font-weight: 600;
+    text-underline-offset: 3px;
+}
+footer {
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 24px;
+    border-top: 1px solid #e5e5e5;
+}
+.share-label {
+    color: #71717a;
+    font-size: 14px;
+}
+a:focus-visible {
+    outline: 2px solid #234c7a;
+    outline-offset: 3px;
 }
 .github-corner:hover .octo-arm {
     animation: octocat-wave 560ms ease-in-out;
@@ -59,5 +69,14 @@ footer {
     }
     .github-corner .octo-arm {
         animation: octocat-wave 560ms ease-in-out;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .github-corner:hover .octo-arm,
+    .github-corner .octo-arm {
+        animation: none;
+    }
+    .shareon > * {
+        transition: none;
     }
 }
