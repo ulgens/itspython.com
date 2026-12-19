@@ -26,6 +26,10 @@ h1 span {
     color: #234c7a;
     text-shadow: none;
 }
+h1 span.keep {
+    color: inherit;
+    white-space: nowrap;
+}
 #python {
     color: #fec115;
 }
