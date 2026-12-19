@@ -45,15 +45,66 @@ h1 span.keep {
 footer {
     grid-row: 2;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    gap: 8px 16px;
     padding: 16px 24px;
     border-top: 1px solid #e5e5e5;
 }
 .share-label {
     color: #71717a;
-    font-size: 14px;
+    font-size: 13px;
+    font-weight: 500;
+}
+.shareon {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.shareon > [class] {
+    box-sizing: border-box;
+    height: 36px;
+    min-width: 36px;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid #e4e4e7;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #3f3f46;
+    line-height: 18px;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+.shareon > [class]:hover {
+    background-color: #f4f4f5;
+    border-color: #d4d4d8;
+    opacity: 1;
+}
+.shareon > *::before {
+    filter: brightness(0) invert(0.25);
+}
+.shareon > [class]:hover::before {
+    filter: brightness(0);
+}
+.shareon > *:empty {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.shareon > *:empty::before {
+    position: static;
+    width: 18px;
+    height: 18px;
+    background-size: 18px 18px;
+}
+.shareon > *:not(:empty) {
+    font-size: 13px;
+}
+.shareon > *:not(:empty)::before {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    background-size: 18px 18px;
 }
 a:focus-visible {
     outline: 2px solid #234c7a;
