@@ -14,22 +14,34 @@ h1 span {
     color: #234c7a;
     text-shadow: none;
 }
-.share {
-    padding-top: 30px;
-    text-align: center;
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-top: 1px solid #e5e5e5;
+}
+.share-label {
+    color: #767676;
+    font-size: 14px;
 }
 #python {
     color: #fec115;
     text-shadow: 1px 1px #838383;
 }
-footer {
-    margin-top: 80px;
+.callout {
+    margin-top: 60px;
     padding: 24px 16px;
     border-top: 1px solid #e5e5e5;
     background-color: #f5f5f5;
     text-align: center;
 }
-footer a {
+.callout a {
     color: #234c7a;
     font-weight: 600;
 }
